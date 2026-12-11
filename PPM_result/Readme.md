@@ -9,9 +9,6 @@ This release contains two FITS catalogs of results from the Poisson Probability 
 
 The SMG parent sample was drawn from A³COSMOS v20220606 (Liu et al. 2019 and Adscheid et al. 2024). The background galaxy sample for the Python PPM analysis used the LePHARE `zfinal` values from COSMOS2025 (COSMOS-Web DR1, v1).
 
-[Overview figure](https://github.com/chance-deng/PPM-analysis-for-COSMOS-Web-field/blob/main/Figure/image.png)
-
-
 For the SFG control catalog, apply the Table 1 thresholds to the catalog measurements using the density contrast `peak_ov_density - 1`.
 
 ## SMG PPM catalog
