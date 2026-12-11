@@ -4,7 +4,7 @@ This release contains two FITS catalogs of results from the Poisson Probability 
 
 | File | Contents |
 | --- | --- |
-| `449SMG_PPM_catalog.fits` | The full sample of 449 submillimeter galaxies (SMGs), including 274 with an associated overdensity candidate and 175 without one. Replaces the association-only SMG table `274unique_SMG_assocwith_ovcandidates.fits`. |
+| `449SMG_PPM_catalog.fits` | The full sample of 449 submillimeter galaxies (SMGs), including 274 with an associated overdensity candidate and 175 without one. |
 | `3005unique_SFG_assocwith_ovcandidates.fits` | 3,005 unique star-forming galaxy (SFG) control beacons with an associated overdensity candidate. |
 
 The SMG parent sample was drawn from A³COSMOS v20220606 (Liu et al. 2019 and Adscheid et al. 2024). The background galaxy sample for the Python PPM analysis used the LePHARE `zfinal` values from COSMOS2025 (COSMOS-Web DR1, v1).
